@@ -1,0 +1,33 @@
+# Data files — too large for git
+ingestion/data/
+data/
+
+# DuckDB database
+*.duckdb
+*.duckdb.wal
+
+# dbt artifacts
+dbt_project/target/
+dbt_project/logs/
+dbt_project/.user.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+
+# pytest
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / env
+.env
+*.key
